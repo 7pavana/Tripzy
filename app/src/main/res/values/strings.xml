@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Tripzy</string>
+
+    <!-- Location and Navigation -->
+    <string name="change_location">Change</string>
+    <string name="map_view">Map View</string>
+    <string name="toggle_map_view">Toggle Map View</string>
+    <string name="location_label">Location</string>
+    <string name="default_location">Bengaluru, India</string>
+    <string name="location_icon">Location Icon</string>
+
+    <!-- Categories -->
+    <string name="restaurants">Restaurants</string>
+    <string name="attractions">Attractions</string>
+    <string name="petrol_bunks">Petrol Bunks</string>
+    <string name="petrol_stations">Petrol Stations</string>
+    <string name="atms">ATMs</string>
+    <string name="hospitals">Hospitals</string>
+    <string name="hotels">Hotels</string>
+
+    <!-- Category Emojis -->
+    <string name="hospital_emoji">🏥</string>
+    <string name="restaurant_emoji">🍽️</string>
+    <string name="attractions_emoji">🏛️</string>
+    <string name="petrol_emoji">⛽</string>
+    <string name="atm_emoji">🏧</string>
+    <string name="hotel_emoji">🏨</string>
+
+    <!-- Discover Fragment -->
+    <string name="discover_title">✈️ Discover</string>
+    <string name="search_hint">Where do you want to go?</string>
+    <string name="search_destinations">🔍 Search destinations...</string>
+    <string name="popular_destinations">Popular Destinations</string>
+    <string name="explore_places">Explore Amazing Places</string>
+    <string name="discover_description">Discover beautiful destinations and create unforgettable memories</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="filter_sort">Filter and Sort</string>
+
+    <!-- Filter Chips -->
+    <string name="chip_attractions">🏛️ Attractions</string>
+    <string name="chip_restaurants">🍽️ Restaurants</string>
+    <string name="chip_hotels">🏨 Hotels</string>
+    <string name="chip_cafes">☕ Cafes</string>
+    <string name="chip_nearby">📍 Nearby</string>
+
+    <!-- Loading and Empty States -->
+    <string name="loading_places">Finding places...</string>
+    <string name="empty_state_icon">🌍</string>
+    <string name="no_places_found">No places found</string>
+    <string name="adjust_filters">Try adjusting your search or filters</string>
+
+    <!-- Item Place Card -->
+    <string name="place_image">Place image</string>
+    <string name="star_emoji">⭐</string>
+    <string name="default_rating">4.5</string>
+    <string name="add_to_favorites">Add to favorites</string>
+    <string name="place_name_default">Place Name</string>
+    <string name="location_pin_emoji">📍</string>
+    <string name="loading_text">Loading...</string>
+    <string name="price_default">💰💰</string>
+    <string name="address_default">Address here</string>
+    <string name="category_attraction">🏛️ Attraction</string>
+
+</resources>

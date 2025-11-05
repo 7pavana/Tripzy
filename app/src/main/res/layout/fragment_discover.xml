@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F7">
+
+    <!-- ✅ POLISHED: Premium App Bar -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        app:elevation="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="20dp"
+            android:paddingBottom="20dp">
+
+            <!-- ✅ POLISHED: Refined Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🗺️ Discover"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#B794F6"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginStart="20dp"
+                android:layout_marginBottom="6dp"/>
+
+            <!-- ✅ NEW: Subtitle for context -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Explore amazing places near you"
+                android:textSize="14sp"
+                android:textColor="#999999"
+                android:fontFamily="sans-serif"
+                android:layout_marginStart="20dp"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- ✅ POLISHED: Premium Search Bar -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="3dp"
+                app:strokeWidth="0dp"
+                app:cardBackgroundColor="@android:color/white">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="6dp"
+                    android:gravity="center_vertical">
+
+                    <EditText
+                        android:id="@+id/searchEditText"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="Search places..."
+                        android:textColorHint="#AAAAAA"
+                        android:textColor="#1A1A1A"
+                        android:background="@android:color/transparent"
+                        android:padding="14dp"
+                        android:textSize="15sp"
+                        android:fontFamily="sans-serif"
+                        android:inputType="text"
+                        android:imeOptions="actionSearch"
+                        android:maxLines="1"
+                        android:autofillHints=""/>
+
+                    <!-- ✅ POLISHED: Location Button -->
+                    <ImageButton
+                        android:id="@+id/locationButton"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_marginEnd="4dp"
+                        android:src="@android:drawable/ic_menu_mylocation"
+                        android:background="@drawable/circle_white"
+                        android:contentDescription="Change Location"
+                        app:tint="#B794F6"/>
+
+                    <!-- ✅ POLISHED: Filter Button -->
+                    <ImageButton
+                        android:id="@+id/filterButton"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_marginEnd="4dp"
+                        android:src="@android:drawable/ic_menu_sort_by_size"
+                        android:background="@drawable/button_rounded"
+                        android:contentDescription="@string/filter_sort"
+                        app:tint="@android:color/white"/>
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ✅ POLISHED: Refined Filter Chips -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:scrollbars="none"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/filterChipGroup"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:singleSelection="false"
+                    app:chipSpacing="10dp">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipAttractions"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="38dp"
+                        android:text="🏛️ Attractions"
+                        android:textColor="#555555"
+                        android:textSize="14sp"
+                        android:fontFamily="sans-serif-medium"
+                        app:chipBackgroundColor="@android:color/white"
+                        app:chipStrokeColor="#DDDDDD"
+                        app:chipStrokeWidth="1dp"
+                        app:checkedIconVisible="false"
+                        app:chipCornerRadius="12dp"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipRestaurants"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="38dp"
+                        android:text="🍽️ Restaurants"
+                        android:textColor="#555555"
+                        android:textSize="14sp"
+                        android:fontFamily="sans-serif-medium"
+                        app:chipBackgroundColor="@android:color/white"
+                        app:chipStrokeColor="#DDDDDD"
+                        app:chipStrokeWidth="1dp"
+                        app:checkedIconVisible="false"
+                        app:chipCornerRadius="12dp"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipHotels"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="38dp"
+                        android:text="🏨 Hotels"
+                        android:textColor="#555555"
+                        android:textSize="14sp"
+                        android:fontFamily="sans-serif-medium"
+                        app:chipBackgroundColor="@android:color/white"
+                        app:chipStrokeColor="#DDDDDD"
+                        app:chipStrokeWidth="1dp"
+                        app:checkedIconVisible="false"
+                        app:chipCornerRadius="12dp"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipCafes"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="38dp"
+                        android:text="☕ Cafes"
+                        android:textColor="#555555"
+                        android:textSize="14sp"
+                        android:fontFamily="sans-serif-medium"
+                        app:chipBackgroundColor="@android:color/white"
+                        app:chipStrokeColor="#DDDDDD"
+                        app:chipStrokeWidth="1dp"
+                        app:checkedIconVisible="false"
+                        app:chipCornerRadius="12dp"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipNearby"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="38dp"
+                        android:text="📍 Nearby"
+                        android:textColor="#555555"
+                        android:textSize="14sp"
+                        android:fontFamily="sans-serif-medium"
+                        app:chipBackgroundColor="@android:color/white"
+                        app:chipStrokeColor="#DDDDDD"
+                        app:chipStrokeWidth="1dp"
+                        app:checkedIconVisible="false"
+                        app:chipCornerRadius="12dp"/>
+
+                </com.google.android.material.chip.ChipGroup>
+            </HorizontalScrollView>
+
+        </LinearLayout>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Places RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/placesRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:clipToPadding="false"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+
+    <!-- Map Container -->
+    <FrameLayout
+        android:id="@+id/map"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+
+    <!-- ✅ POLISHED: Loading State -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/loadingCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="6dp"
+        app:cardBackgroundColor="@android:color/white"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="40dp"
+            android:gravity="center">
+
+            <ProgressBar
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:indeterminateTint="#B794F6"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Loading places..."
+                android:textSize="14sp"
+                android:textColor="#999999"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginTop="20dp"/>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- ✅ POLISHED: Empty State -->
+    <LinearLayout
+        android:id="@+id/emptyStateLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="40dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔍"
+            android:textSize="72sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No places found"
+            android:textSize="20sp"
+            android:textColor="#1A1A1A"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Try adjusting your search or filters"
+            android:textSize="14sp"
+            android:textColor="#999999"
+            android:fontFamily="sans-serif"
+            android:textAlignment="center"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+    <!-- ✅ POLISHED: Premium FAB -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/mapViewFab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="24dp"
+        android:src="@android:drawable/ic_dialog_map"
+        android:contentDescription="Map View"
+        app:tint="@android:color/white"
+        app:backgroundTint="#B794F6"
+        app:elevation="8dp"
+        app:borderWidth="0dp"
+        app:fabSize="normal"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

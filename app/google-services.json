@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "369830324021",
+    "project_id": "tripzy-947e3",
+    "storage_bucket": "tripzy-947e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369830324021:android:e429f799618d30e7594e7c",
+        "android_client_info": {
+          "package_name": "com.trip_app.tripzy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQFvdvre7vR35dJ4MFrTbHYjQ0Odex1iM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369830324021:android:98b865bdc8303a3c594e7c",
+        "android_client_info": {
+          "package_name": "com.tripzy.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQFvdvre7vR35dJ4MFrTbHYjQ0Odex1iM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

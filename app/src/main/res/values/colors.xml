@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary App Colors (Material Design 3 for Travel) -->
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#1976D2</color>
+    <color name="colorAccent">#FF4081</color>
+
+    <!-- CRITICAL: Missing color that caused the error -->
+    <color name="primary_color">#2196F3</color>
+    <color name="primary_color_dark">#1976D2</color>
+    <color name="primary_color_light">#BBDEFB</color>
+
+    <!-- Navigation Colors -->
+    <color name="nav_item_selected">#2196F3</color>
+    <color name="nav_item_unselected">#757575</color>
+
+    <!-- Background Colors -->
+    <color name="background_color">#FFFFFF</color>
+    <color name="surface_color">#F5F5F5</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Bottom Navigation Color -->
+    <color name="bottom_nav_color">#2196F3</color>
+
+    <!-- Travel App Specific Colors (Professional 2025 Palette) -->
+    <color name="travel_orange">#FF7043</color>        <!-- Warm adventure -->
+    <color name="travel_teal">#26A69A</color>          <!-- Ocean/relaxation -->
+    <color name="travel_amber">#FFB74D</color>         <!-- Sunshine/warmth -->
+    <color name="travel_green">#66BB6A</color>         <!-- Nature/eco -->
+
+    <!-- Status & UI Colors -->
+    <color name="status_bar_color">#1976D2</color>
+    <color name="success_color">#4CAF50</color>
+    <color name="warning_color">#FF9800</color>
+    <color name="error_color">#F44336</color>
+
+    <!-- Basic Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="light_gray">#EEEEEE</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Card & Surface Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_elevation">#E0E0E0</color>
+    <color name="surface_variant">#F3F4F6</color>
+
+    <!-- Professional Travel App Gradients (for future use) -->
+    <color name="gradient_start">#2196F3</color>
+    <color name="gradient_end">#1976D2</color>
+</resources>

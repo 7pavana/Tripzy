@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme - No Action Bar -->
+    <style name="Base.Theme.Tripzy" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary colors - Purple theme -->
+        <item name="colorPrimary">#B794F6</item>
+        <item name="colorPrimaryVariant">#764ba2</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Secondary colors - Coral/Orange accent -->
+        <item name="colorSecondary">#FF7E67</item>
+        <item name="colorSecondaryVariant">#FFBB5C</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <!-- Surface colors -->
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#000000</item>
+
+        <!-- Background colors -->
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="colorOnBackground">#000000</item>
+
+        <!-- Status bar - Transparent for full gradient -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+
+        <!-- Remove action bar -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.Tripzy" parent="Base.Theme.Tripzy" />
+</resources>
